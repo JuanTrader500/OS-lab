@@ -96,6 +96,10 @@ con PID == 150
 
 
 
+# Sustentacion parte 2
+
+[▶ Ver el video de la sustentación (Parte 2)](https://drive.google.com/file/d/1RZFDTXLht6GyEN5lXVQHOP6vKKpFY8zi/view?usp=sharing)
+
 
 # Tabla 7 — Predicción vs. realidad (Prácticas 3 a 6)
 
